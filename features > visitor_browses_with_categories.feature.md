@@ -23,3 +23,7 @@ Feature: Visitor browses with Categories
 
 
 ```
+- ![](//s3.amazonaws.com/gitnesse/github/undefined.png) **Uncategorized Entries are present on the homepage**
+- Ess Macbook - May 08, 2015, 1:20 PM
+
+---
