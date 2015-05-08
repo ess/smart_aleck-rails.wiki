@@ -17,6 +17,6 @@ Feature: User adds an Entry
     And the new entry is displayed
 ```
 - ![](//s3.amazonaws.com/gitnesse/github/passed.png) **Adding an Entry**
-- Ess Macbook - May 08, 2015, 1:20 PM
+- Ess Macbook - May 08, 2015, 1:22 PM
 
 ---

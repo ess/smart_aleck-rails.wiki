@@ -20,10 +20,10 @@ Feature: User adds a Category
     And it appears in the Category List
 ```
 - ![](//s3.amazonaws.com/gitnesse/github/passed.png) **Getting to the Category Manager**
-- Ess Macbook - May 08, 2015, 1:20 PM
+- Ess Macbook - May 08, 2015, 1:22 PM
 
 ---
 - ![](//s3.amazonaws.com/gitnesse/github/passed.png) **Adding a Category**
-- Ess Macbook - May 08, 2015, 1:20 PM
+- Ess Macbook - May 08, 2015, 1:22 PM
 
 ---
